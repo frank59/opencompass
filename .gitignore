@@ -1,7 +1,8 @@
 .DS_Store
 output_*/
 outputs/
-/scripts/
+scripts/
+!.github/scripts/
 icl_inference_output/
 .vscode/
 tmp/

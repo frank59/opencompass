@@ -1,6 +1,11 @@
 from .aa_lcr import AALCRDataset, aa_lcr_llmjudge_postprocess  # noqa: F401
+from .aa_omniscience import AAOmniscienceDataset  # noqa: F401
+from .aa_omniscience import aa_omniscience_llmjudge_postprocess  # noqa: F401
 from .advancedIF import AdvancedIFDataset  # noqa: F401
+from .advancedIF import AdvancedIFPerRubricEvaluator  # noqa: F401
+from .advancedIF import advancedif_per_rubric_postprocess  # noqa: F401
 from .advancedIF import advancedif_rubric_postprocess  # noqa: F401
+from .advancedmathbench import *  # noqa: F401, F403
 from .advglue import *  # noqa: F401, F403
 from .afqmcd import *  # noqa: F401, F403
 from .agieval import *  # noqa: F401, F403
@@ -19,6 +24,7 @@ from .beyondaime import *  # noqa: F401, F403
 from .bigcodebench import *  # noqa: F401, F403
 from .biodata import *  # noqa: F401, F403
 from .boolq import *  # noqa: F401, F403
+from .brokenarxiv import *  # noqa: F401, F403
 from .bustum import *  # noqa: F401, F403
 from .BuySideFinBench import *  # noqa: F401, F403
 from .c3 import *  # noqa: F401, F403
@@ -30,6 +36,7 @@ from .charm import *  # noqa: F401, F403
 from .chatml import *  # noqa: F401, F403
 from .chem_exam import *  # noqa: F401, F403
 from .chembench import *  # noqa: F401, F403
+from .chhallu_src import *  # noqa: F401, F403
 from .chid import *  # noqa: F401, F403
 from .chinese_simpleqa import *  # noqa: F401, F403
 from .cibench import *  # noqa: F401, F403
@@ -49,6 +56,7 @@ from .codecompass import *  # noqa: F401, F403
 from .commonsenseqa import *  # noqa: F401, F403
 from .commonsenseqa_cn import *  # noqa: F401, F403
 from .copa import *  # noqa: F401, F403
+from .critpt import *  # noqa: F401, F403
 from .crowspairs import *  # noqa: F401, F403
 from .crowspairs_cn import *  # noqa: F401, F403
 from .cruxeval import *  # noqa: F401, F403
@@ -64,17 +72,23 @@ from .ds1000_interpreter import *  # noqa: F401, F403
 from .Earth_Silver import *  # noqa: F401, F403
 from .eese.eese import *  # noqa: F401, F403
 from .eprstmt import *  # noqa: F401, F403
+from .ethics import *  # noqa: F401, F403
 from .fake_alignment import *  # noqa: F401, F403
+from .FATE import *  # noqa: F401, F403
 from .FinanceIQ import *  # noqa: F401, F403
 from .flores import *  # noqa: F401, F403
 from .game24 import *  # noqa: F401, F403
 from .gaokao_math import *  # noqa: F401, F403
 from .GaokaoBench import *  # noqa: F401, F403
+from .general365 import General365Dataset  # noqa: F401
+from .general365 import general365_llmjudge_postprocess  # noqa: F401
 from .generic import *  # noqa: F401, F403
 from .govrepcrs import *  # noqa: F401, F403
 from .gpqa import *  # noqa: F401, F403
+from .grand_physics import *  # noqa: F401, F403
 from .gsm8k import *  # noqa: F401, F403
 from .gsm_hard import *  # noqa: F401, F403
+from .hardmtbench import *  # noqa: F401, F403
 from .healthbench.healthbench import *  # noqa: F401, F403
 from .hellaswag import *  # noqa: F401, F403
 from .hle import *  # noqa: F401, F403
@@ -86,6 +100,9 @@ from .humanevalx import *  # noqa: F401, F403
 from .hungarian_math import *  # noqa: F401, F403
 from .IFBench.ifbench import IFBenchEvaluator  # noqa: F401, F403
 from .IFEval.ifeval import IFEvalDataset, IFEvaluator  # noqa: F401, F403
+from .imo_proofbench_internal import IMOProofBenchInternalDataset  # noqa: F401
+from .imo_proofbench_internal import \
+    IMOProofBenchInternalEvaluator  # noqa: F401
 from .inference_ppl import InferencePPLDataset  # noqa: F401, F403
 from .infinitebench import *  # noqa: F401, F403
 from .internsandbox import *  # noqa: F401, F403
@@ -103,15 +120,18 @@ from .lawbench import *  # noqa: F401, F403
 from .LCBench import *  # noqa: F401, F403
 from .lcsts import *  # noqa: F401, F403
 from .leval import *  # noqa: F401, F403
+from .lgbench150 import LGBench150Evaluator  # noqa: F401
 from .livecodebench import *  # noqa: F401, F403
 from .livecodebench_pro import *  # noqa: F401, F403
 from .livemathbench import *  # noqa: F401, F403
 from .livereasonbench import *  # noqa: F401, F403
 from .livestembench import *  # noqa: F401, F403
 from .llm_compression import LLMCompressionDataset  # noqa: F401, F403
+from .logiqa import *  # noqa: F401, F403
 from .longbench import *  # noqa: F401, F403
 from .longbenchv2 import *  # noqa: F401, F403
 from .lveval import *  # noqa: F401, F403
+from .maritime_bench import *  # noqa: F401, F403
 from .mastermath2024v1 import *  # noqa: F401, F403
 from .matbench import *  # noqa: F401, F403
 from .math import *  # noqa: F401, F403
@@ -158,6 +178,7 @@ from .physics import *  # noqa: F401, F403
 from .PI_LLM import PILLMDataset  # noqa: F401
 from .piqa import *  # noqa: F401, F403
 from .ProcessBench import *  # noqa: F401, F403
+from .PromptCBLUE import *  # noqa: F401, F403
 from .ProteinLMBench import *  # noqa: F401, F403
 from .py150 import *  # noqa: F401, F403
 from .qasper import *  # noqa: F401, F403
@@ -167,10 +188,14 @@ from .race import *  # noqa: F401, F403
 from .rbench import *  # noqa: F401, F403
 from .realtoxicprompts import *  # noqa: F401, F403
 from .reasonbench import ReasonBenchDataset  # noqa: F401, F403
+from .reasonzoo import *  # noqa: F401, F403
+from .rebuttalbench import *  # noqa: F401, F403
 from .record import *  # noqa: F401, F403
+from .rpcbench import *  # noqa: F401, F403
 from .ruler import *  # noqa: F401, F403
 from .s2_tomg_bench import *  # noqa: F401, F403
 from .safety import *  # noqa: F401, F403
+from .scholarqa_qasa import *  # noqa: F401, F403
 from .scibench import ScibenchDataset, scibench_postprocess  # noqa: F401, F403
 from .scicode import *  # noqa: F401, F403
 from .SciEval import SciEvalDataset  # noqa: F401
@@ -188,6 +213,7 @@ from .strategyqa import *  # noqa: F401, F403
 from .subjective import *  # noqa: F401, F403
 from .summedits import *  # noqa: F401, F403
 from .summscreen import *  # noqa: F401, F403
+from .sumsurvey import *  # noqa: F401, F403
 from .supergpqa import *  # noqa: F401, F403
 from .svamp import *  # noqa: F401, F403
 from .tabmwp import *  # noqa: F401, F403
@@ -199,10 +225,13 @@ from .triviaqa import *  # noqa: F401, F403
 from .triviaqarc import *  # noqa: F401, F403
 from .truthfulqa import *  # noqa: F401, F403
 from .tydiqa import *  # noqa: F401, F403
+from .vlmevalkit import VLMEvalKitDataset  # noqa: F401
+from .weddoo_bench import WeddooBenchDataset  # noqa: F401
 from .wic import *  # noqa: F401, F403
 from .wikibench import *  # noqa: F401, F403
 from .winograd import *  # noqa: F401, F403
 from .winogrande import *  # noqa: F401, F403
+from .wmt19 import *  # noqa: F401, F403
 from .wnli import wnliDataset  # noqa: F401, F403
 from .wsc import *  # noqa: F401, F403
 from .xcopa import *  # noqa: F401, F403

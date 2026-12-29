@@ -1,4 +1,29 @@
 DATASETS_MAPPING = {
+    "opencompass/LogiQA": {
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/LogiQA",
+    },
+    "opencompass/lgbench150": {
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/lgbench150_data",
+    },
+    "opencompass/AA-LCR":{
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/aa_lcr",
+    },
+    "opencompass/AA-LCR-v1.1": {
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/aa_lcr_v1_1",
+    },
+    "opencompass/QASPER":{
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/QASPER/qasper-dev-v0.3.json",
+    },
     "opencompass/MultiIF":{
         "ms_id": None,
         "hf_id": None,
@@ -19,6 +44,11 @@ DATASETS_MAPPING = {
         "hf_id": "ZeroLoss-Lab/ELBench",
         "local": "./data/elbench",
     },
+    "opencompass/WeddooBench": {
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/weddoo_bench/weddoo_bench_v1.jsonl",
+    },
     "opencompass/S2-TOMG-Bench":{
         "ms_id": None,
         "hf_id": None,
@@ -38,6 +68,11 @@ DATASETS_MAPPING = {
         "ms_id": None,
         "hf_id": None,
         "local": "./data/imo-bench-answerbench.jsonl",
+    },
+    "opencompass/IMO-ProofBench-Internal": {
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/imo_proofbench_internal/imo_proofbench_num60.jsonl",
     },
     "opencompass/IFEval": {
         "ms_id": None,
@@ -233,11 +268,11 @@ DATASETS_MAPPING = {
         "hf_id": None,
         "local": "./data/mbpp_plus/mbpp_plus.jsonl",
     },
-    # 'opencompass/mbpp': {
-    #     'ms_id': 'opencompass/mbpp',
-    #     'hf_id': 'opencompass/mbpp',
-    #     'local': './data/mbpp/mbpp.jsonl',
-    # },
+    "opencompass/mbpp_cn": {
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/mbpp_cn/mbpp_cn.jsonl",
+    },
     "opencompass/sanitized_mbpp": {
         "ms_id": "opencompass/mbpp",
         "hf_id": "opencompass/mbpp",
@@ -288,6 +323,12 @@ DATASETS_MAPPING = {
         "ms_id": "",
         "hf_id": "",
         "local": "./data/korbench",
+    },
+    #ReasonZoo
+    "opencompass/reasonzoo": {
+        "ms_id": "opencompass/ReasonZoo",
+        "hf_id": "opencompass/ReasonZoo",
+        "local": "./data/reasonzoo",
     },
     # Lambada
     "opencompass/lambada": {
@@ -462,6 +503,52 @@ DATASETS_MAPPING = {
         "hf_id": "",
         "local": "./data/hmmt2026/hmmt_feb_2026.jsonl",
     },
+    "opencompass/arxivmath_0826": {
+        "ms_id": "",
+        "hf_id": "",
+        "local": "./data/arxivmath/arxivmath_0826.jsonl",
+    },
+    "opencompass/arxivmath_0926": {
+        "ms_id": "",
+        "hf_id": "",
+        "local": "./data/arxivmath/arxivmath_0926.jsonl",
+    },
+    "opencompass/arxivmath_1026": {
+        "ms_id": "",
+        "hf_id": "",
+        "local": "./data/arxivmath/arxivmath_1026.jsonl",
+    },
+    "opencompass/hardmtbench": {
+        "ms_id": "",
+        "hf_id": "",
+        "local": "./data/hardmtbench/HardMTBench.jsonl",
+    },
+    "opencompass/rebuttalbench": {
+        "ms_id": "",
+        "hf_id": "",
+        "local": "./data/rebuttalbench/",
+    },
+    "opencompass/FATE-X": {
+        "ms_id": "",
+        "hf_id": "",
+        "local": "./data/fatex/",
+    },
+    "opencompass/FATE-H": {
+        "ms_id": "",
+        "hf_id": "",
+        "local": "./data/fateh/",
+    },
+    "opencompass/sumsurvey": {
+        "ms_id": "",
+        "hf_id": "",
+        "local": "./data/sumsurvey/sumsurvey.jsonl",
+    },
+    "opencompass/AdvancedMathBench": {
+        "ms_id": "",
+        "hf_id": "",
+        "local": "./data/AdvancedMathBench/"
+                 "mathproofbench_proverbench_num245_0928rc1.jsonl",
+    },
     "opencompass/cmo_fib": {
         "ms_id": "",
         "hf_id": "",
@@ -572,6 +659,11 @@ DATASETS_MAPPING = {
         "hf_id": "",
         "local": "./data/OlympiadBench",
     },
+    "opencompass/maritimebench": {
+        "ms_id": "HiDolphin/MaritimeBench",
+        "hf_id": "Hi-Dolphin/MaritimeBench",
+        "local": "./data/maritimebench",
+    },
     "opencompass/ClimaQA-Gold": {
         "ms_id": "",
         "hf_id": "",
@@ -616,6 +708,11 @@ DATASETS_MAPPING = {
         "ms_id": "",
         "hf_id": "",
         "local": "./data/medbullets/medbullets.csv",
+    },
+    "opencompass/GrandPhysics": {
+        "ms_id": "",
+        "hf_id": "",
+        "local": "./data/GrandPhysics_50_questions.json",
     },
     "opencompass/Chem_exam_gaokao":{
         "ms_id": "",
@@ -682,6 +779,34 @@ DATASETS_MAPPING = {
 }
 
 DATASETS_URL = {
+    "/imo_proofbench_internal/": {
+        "url":
+        "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/imo_proofbench_internal.zip",
+        "md5": "ec7abdb7a9af1e6e72367ed337509c51",
+    },
+    "/MolecularIQ": {
+        "url":
+        "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/MolecularIQ.zip",
+        "md5": "1e73e90a7231bb19de0604798334b558",
+    },
+    "/LogiQA": {
+        "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/LogiQA.zip",
+        "md5": "98bb4e8bf45a9f84008429110644d37f",
+    },
+    "/reasonzoo": {
+        "url":
+        "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/reasonzoo.zip",
+        "md5": "f4a410c98a8f8c9206c2799ebc9b133d",
+    },
+    "/lgbench150_data": {
+        "url":
+        "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/lgbench150_data.zip",
+        "md5": "9013a5c35d2ad5ff1bf5960c26d290cc",
+    },
+    "/AA-LCR": {
+        "url":"http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/aa_lcr.zip",
+        "md5":"d795853a0897f69afa23df955ea8f68f",
+    },
     "/IFbench": {
         "url":"http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/IFBench.zip",
         "md5":"b1c63b31e3312f929c6318977de4cdd3",
@@ -810,6 +935,11 @@ DATASETS_URL = {
         "url":
         "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/mbpp_plus.zip",
         "md5": "a1a2207e449462849024660b29e67dde",
+    },
+    "/mbpp_cn/": {
+        "url":
+        "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/mbpp_cn.zip",
+        "md5": "7f449cf86c2e1593a3e6bff700a98bad",
     },
     "/mbpp/": {
         "url":
@@ -944,7 +1074,7 @@ DATASETS_URL = {
     "/scicode": {
         "url":
         "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/scicode.zip",
-        "md5": "9c6c64b8c70edc418f713419ea39989c",
+        "md5": "f82cf21bd0c5c96c39cbcab17e0b37de",
     },
     "/commonsenseqa": {
         "url":
@@ -1038,6 +1168,30 @@ DATASETS_URL = {
     "/hmmt2026": {
         "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/hmmt_feb_2026.zip",
         "md5": "442642baa94de9e8a67903d7d5aef44b",
+    },
+    "/arxivmath/": {
+        "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/arxivmath.zip",
+        "md5": "aef73bc47b01812158fb3d36ce13d067",
+    },
+    "/hardmtbench/": {
+        "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/hardmtbench.zip",
+        "md5": "41b911a33865a2a63dbe1ed3e79907da",
+    },
+    "/rebuttalbench/": {
+        "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/rebuttalbench.zip",
+        "md5": "f8272c40a5f49d92611c8fe54ed52c4a",
+    },
+    "/fatex/": {
+        "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/fatex.zip",
+        "md5": "66d2b3751baad47ba681ff311ae6b3f7",
+    },
+    "/fateh/": {
+        "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/fateh.zip",
+        "md5": "235fd122bb609f84711239af3e2c595d",
+    },
+    "/sumsurvey/": {
+        "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/sumsurvey.zip",
+        "md5": "f4f07eb68369c695c32571fbad0b4c25",
     },
     "/cmo": {
         "url":
@@ -1147,5 +1301,13 @@ DATASETS_URL = {
     "/imo-bench-answerbench": {
         "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/imo-bench-answerbench.zip",
         "md5": "34b814c97344016d5b597d75a8fff7be",
+    },
+    "/GrandPhysics": {
+        "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/GrandPhysics_50_questions.zip",
+        "md5": "06e37ec7676c800d3c0010ee4cb93765",
+    },
+    "/weddoo_bench": {
+        "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/weddoo_bench.zip",
+        "md5": "31885c7e63748429a12d6c585cff3ca4",
     }
 }
